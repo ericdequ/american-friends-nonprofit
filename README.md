@@ -23,7 +23,7 @@ Everything below is a placeholder on the site right now. Each item lists **what 
 
 | # | What we need | Where it shows on the site | Edit in `content/site.ts` |
 | --- | --- | --- | --- |
-| 1 | **Donation page link** (Zeffy, Givebutter, Donorbox, PayPal Giving Fund, etc.) | "Donate now", the $25–$500 buttons, "Other amount" | `donate.primaryUrl` and `donate.options` → "Give online" `url` |
+| 1 | **Donation page link** (Zeffy, Givebutter, Donorbox, PayPal Giving Fund, etc.) and the **name of that company** | "Donate now", the $25–$500 buttons, "Other amount". The name shows on the "Privacy and cookies" page | `donate.primaryUrl` and `donate.options` → "Give online" `url`, plus `donate.provider` |
 | 2 | **Monthly giving link** (often the same platform) | "Start monthly gift" button | `donate.options` → "Give monthly" `url` |
 | 3 | **501(c)(3) status**: pending or approved | Donate section + footer legal line | `legal.taxStatus` (`"pending"` or `"approved"`) |
 | 4 | **EIN** (federal tax ID, format XX-XXXXXXX) | Donate section + footer | `legal.ein` |
@@ -107,6 +107,12 @@ The hero, "How it works" section, and gallery use the privacy-edited group photo
 These changes do not remove prior Git history, old deployment URLs, or copies already cached by social networks or browsers. After deployment, verify old asset URLs no longer serve the media and refresh cached social previews where needed.
 
 Run `npm run test:media`, `npm run lint`, and `npm run build` before publishing. Review the group photo at full size as well as its cropped placements.
+
+### Privacy and cookies page (`/privacy`)
+
+Every page links to `/privacy#cookies` as "Privacy and cookies". The page says what the site's code does: what it collects, what it keeps in the browser, and which outside companies are involved. Its donation wording follows `donate` in `content/site.ts`: "not open yet" while no link is set, and the company named in `donate.provider` once one is.
+
+The page speaks in the organization's name, so the board should read and approve it before launch. If you add anything that changes what it says (a contact form, a sign-up, visitor statistics, an embedded video or map), update `app/privacy/page.tsx` in the same change. `npm run test:privacy` fails if the page or a link to it goes missing, if a font from Google, analytics or browser storage is added, or if a donation link is set without `donate.provider`. Run it before publishing, with the checks above.
 
 ### Photo gallery (`content/gallery.ts`)
 

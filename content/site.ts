@@ -73,6 +73,12 @@ export const site = {
   // Stripe, GoFundMe, …). Fill in ONE of the three options below.
   // The pop-up picks the first one that's filled in: A, then B, then C.
   donate: {
+    // The name of the donation company, e.g. "Zeffy". The "Privacy and cookies"
+    // page (/privacy) tells visitors that this company takes the gift.
+    // Fill it in together with option A, B or C below: `npm run test:privacy`
+    // fails if a donation link is set and this is still empty.
+    provider: "",
+
     // A) Full embed code: paste exactly what your platform gives you under
     //    "Embed", "Widget" or "Add to website" (the <script> and <div>/<iframe> code).
     //    Put it between the backticks ` `.
