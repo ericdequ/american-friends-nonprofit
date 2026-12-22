@@ -73,6 +73,12 @@ export default function DonatePage() {
         <Link href="/" className="mt-3 text-center text-sm font-semibold text-white/80 hover:text-white">
           ← Learn more about our work
         </Link>
+        <Link
+          href="/privacy#cookies"
+          className="mt-3 text-center text-xs text-white/60 underline underline-offset-2 hover:text-white"
+        >
+          Privacy and cookies
+        </Link>
       </div>
     </main>
   );

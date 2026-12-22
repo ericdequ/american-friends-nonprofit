@@ -19,5 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // Lets the photos show up in Google Images.
       images: gallery.items.filter((item) => !isVideo(item)).map((item) => `${baseUrl}${item.src}`),
     },
+    { url: `${baseUrl}/privacy`, changeFrequency: "yearly", priority: 0.2 },
   ];
 }

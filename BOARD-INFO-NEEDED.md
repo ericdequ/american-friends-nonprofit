@@ -82,7 +82,7 @@ The site now uses real photos from Ukraine instead of illustrations. Before they
 - [ ] **A short story or quote** from a volunteer, partner or family who was helped, with their permission.
 - [ ] **Board photos and one-line bios** (optional). The site shows initials until then.
 - [ ] **Final logo decision.** The cartoon logo (child with aid box in a heart) is no longer shown on the page. The heart logo is still used in the header and browser tab. Do you want the cartoon logo back anywhere?
-- [ ] **Privacy policy.** Needed once we collect donations or emails. A standard nonprofit template works; the board should approve it.
+- [ ] **Privacy policy.** Needed once we collect donations or emails. A standard nonprofit template works; the board should approve it. *The site now has a short "Privacy and cookies" page (linked at the bottom of every page) that says only what the website itself does. It is written in the organization's name, so please read it and approve or correct it. It will name the donation platform once you choose one.*
 - [ ] **Annual report or IRS Form 990**, when available, to post for transparency.
 
 ---

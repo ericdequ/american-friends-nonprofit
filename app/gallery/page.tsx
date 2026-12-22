@@ -127,6 +127,9 @@ export default function GalleryPage() {
           <a href={`mailto:${site.email}`} className="hover:text-white">
             {site.email}
           </a>
+          <Link href="/privacy#cookies" className="underline underline-offset-2 hover:text-white">
+            Privacy and cookies
+          </Link>
         </div>
       </footer>
     </>

@@ -729,7 +729,12 @@ export default function Home() {
           </div>
         </div>
         <div className="border-t border-white/10">
-          <p className="mx-auto max-w-6xl px-4 py-6 text-xs text-white/50 sm:px-6">{taxLine}</p>
+          <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-6 text-xs text-white/50 sm:px-6">
+            <p>{taxLine}</p>
+            <a href="/privacy#cookies" className="text-white/70 underline underline-offset-2 hover:text-white">
+              Privacy and cookies
+            </a>
+          </div>
         </div>
       </footer>
     </>
